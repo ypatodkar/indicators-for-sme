@@ -1,0 +1,53 @@
+name: Refresh economic indicators
+on:
+  schedule:
+    - cron: '23 10 * * *'
+  workflow_dispatch:
+    inputs:
+      months:
+        description: Completed months of components to re-fetch (1–36)
+        default: '4'
+        type: string
+permissions:
+  contents: write
+concurrency:
+  group: data-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch publisher data
+        env:
+          MONTHS: ${{ inputs.months || '4' }}
+        run: python scripts/collect.py --months "$MONTHS"
+      - name: Validate snapshot
+        run: python -m unittest discover -s scripts -p 'test_*.py'
+      - name: Commit changed observations
+        id: commit
+        run: |
+          git add data/indicators.json
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore(data): refresh economic indicators'
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Deploy refreshed snapshot
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          if [ -n "$DEPLOY_HOOK" ]; then
+            curl --fail --silent --show-error --max-time 30 -X POST "$DEPLOY_HOOK"
+          else
+            echo "No deploy hook configured. Vercel Git integration may reject bot commits."
+          fi
