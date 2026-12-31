@@ -655,6 +655,55 @@
     },
     {
       "indicator": "energy",
+      "month": "2026-01",
+      "value": -3.8251,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "energy",
+      "month": "2026-02",
+      "value": -3.3659,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "energy",
+      "month": "2026-03",
+      "value": 3.2009,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "energy",
+      "month": "2026-04",
+      "value": 25.0,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "energy",
+      "month": "2026-05",
+      "value": 30.7958,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "energy",
+      "month": "2026-06",
+      "value": 27.1789,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "energy",
+      "month": "2026-07",
+      "value": 19.8178,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "energy",
       "month": "2026-08",
       "value": 23.1555,
       "source": "MoSPI WPI (2022-23 base; calculated YoY)",
@@ -680,6 +729,55 @@
       "value": 31.2217,
       "source": "MoSPI WPI (2022-23 base; calculated YoY)",
       "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "food",
+      "month": "2026-01",
+      "value": 2.13,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
+    },
+    {
+      "indicator": "food",
+      "month": "2026-02",
+      "value": 3.47,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
+    },
+    {
+      "indicator": "food",
+      "month": "2026-03",
+      "value": 3.87,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
+    },
+    {
+      "indicator": "food",
+      "month": "2026-04",
+      "value": 4.2,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
+    },
+    {
+      "indicator": "food",
+      "month": "2026-05",
+      "value": 4.78,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
+    },
+    {
+      "indicator": "food",
+      "month": "2026-06",
+      "value": 5.32,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
+    },
+    {
+      "indicator": "food",
+      "month": "2026-07",
+      "value": 5.52,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
     },
     {
       "indicator": "food",
@@ -1287,6 +1385,55 @@
     },
     {
       "indicator": "manufactured",
+      "month": "2026-01",
+      "value": 2.8226,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "manufactured",
+      "month": "2026-02",
+      "value": 3.6145,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "manufactured",
+      "month": "2026-03",
+      "value": 4.8048,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "manufactured",
+      "month": "2026-04",
+      "value": 6.68,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "manufactured",
+      "month": "2026-05",
+      "value": 7.677,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "manufactured",
+      "month": "2026-06",
+      "value": 7.7767,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "manufactured",
+      "month": "2026-07",
+      "value": 8.2917,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "manufactured",
       "month": "2026-08",
       "value": 8.4661,
       "source": "MoSPI WPI (2022-23 base; calculated YoY)",
@@ -1310,6 +1457,55 @@
       "indicator": "manufactured",
       "month": "2026-11",
       "value": 9.0457,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "primary",
+      "month": "2026-01",
+      "value": -0.0891,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "primary",
+      "month": "2026-02",
+      "value": 1.6393,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "primary",
+      "month": "2026-03",
+      "value": 2.5783,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "primary",
+      "month": "2026-04",
+      "value": 3.9631,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "primary",
+      "month": "2026-05",
+      "value": 5.2632,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "primary",
+      "month": "2026-06",
+      "value": 7.0046,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "primary",
+      "month": "2026-07",
+      "value": 8.6111,
       "source": "MoSPI WPI (2022-23 base; calculated YoY)",
       "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
     },
@@ -1900,6 +2096,55 @@
       "source": "BIS / RBI policy rate",
       "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
       "observation_date": "2026-10-19"
+    },
+    {
+      "indicator": "transport",
+      "month": "2026-01",
+      "value": 0.09,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
+    },
+    {
+      "indicator": "transport",
+      "month": "2026-02",
+      "value": -0.05,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
+    },
+    {
+      "indicator": "transport",
+      "month": "2026-03",
+      "value": 0.0,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
+    },
+    {
+      "indicator": "transport",
+      "month": "2026-04",
+      "value": -0.01,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
+    },
+    {
+      "indicator": "transport",
+      "month": "2026-05",
+      "value": 1.75,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
+    },
+    {
+      "indicator": "transport",
+      "month": "2026-06",
+      "value": 4.32,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
+    },
+    {
+      "indicator": "transport",
+      "month": "2026-07",
+      "value": 4.44,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
     },
     {
       "indicator": "transport",
