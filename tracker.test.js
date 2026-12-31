@@ -1,0 +1,11 @@
+const {test}=require('node:test');const assert=require('node:assert/strict');const T=require('./tracker-data');
+const rows=(indicator,start,values)=>values.flatMap((value,i)=>value===null?[]:[{indicator,month:`2026-${String(start+i).padStart(2,'0')}`,value}]);
+const wpi=rows('wpi',1,[1.19,2.18,3.98,8.36,9.88,9.97,9.78,9.92,11.39,12.29,11.92]),cpi=rows('cpi',1,[2.74,3.21,3.4,3.48,3.93,4.38,4.45,4.83,5.54,6.09,6.17]);
+test('finds when wholesale passed retail and when retail crossed the RBI limit',()=>{const d=T.build([...wpi,...cpi]);assert.equal(d.end,'2026-11');assert.equal(d.months.length,12);assert.equal(d.months[0],'2025-12');assert.equal(d.months[d.passed],'2026-03');assert.equal(d.months[d.crossed],'2026-10');assert.equal(d.main.cpi[0],null);});
+test('waits for both figures before moving the headline month',()=>{const d=T.build([...wpi,...cpi,...rows('cpi',12,[6.4])]);assert.equal(d.end,'2026-11');assert.equal(T.build([...wpi,...cpi,...rows('cpi',12,[6.4]),...rows('wpi',12,[11])]).end,'2026-12');});
+test('no markers when wholesale is behind and retail is inside the limit',()=>{const d=T.build([...rows('wpi',1,[5,4,1]),...rows('cpi',1,[7,5,3])]);assert.equal(d.passed,-1);assert.equal(d.crossed,-1);});
+test('costs are sorted, keep their own month and allow falls',()=>{const d=T.build([...wpi,...cpi,...rows('energy',10,[32,-3]),...rows('food',10,[8.9])]);assert.deepEqual(d.costs.map(c=>[c.id,c.month,c.value]),[['food','2026-10',8.9],['energy','2026-11',-3]]);});
+test('bad or missing data gives nothing rather than wrong numbers',()=>{for(const bad of [undefined,null,[],{},wpi,[{indicator:'cpi',month:'2026-13',value:1},{indicator:'wpi',month:'2026-01',value:'9'}]])assert.equal(T.build(bad),null);});
+test('release dates follow the data month, across the year end',()=>{const d=T.nextRelease('2026-11',12);assert.deepEqual([d.getFullYear(),d.getMonth(),d.getDate()],[2027,0,12]);});
+test('axis covers negatives',()=>{assert.deepEqual(T.scale([-3.8,32.8,null]),{lo:-10,hi:40,step:10});});
+test('the committed snapshot can be drawn',()=>{assert.ok(T.build(require('./data/indicators.json').observations));});

@@ -15,11 +15,11 @@ Open http://localhost:8000. No API key or frontend build step required.
 ```sh
 python3 scripts/collect.py --months 4
 python3 -m unittest discover -s scripts -p 'test_*.py'
-node --test model.test.js
+node --test
 node scripts/build.js
 ```
 
-The GitHub Actions workflow refreshes publisher data once per day (10:23 UTC), or manually under **Actions → Refresh economic indicators → Run workflow**. It commits the snapshot only when data or source status changes. Use the manual `months` input for deeper backfill (up to 36 months). The default refresh revisits four completed months of components to capture revisions. The initial history is intentionally limited to the newest comparable base years and a targeted component backfill.
+The GitHub Actions workflow refreshes publisher data once per day (10:23 UTC), or manually under **Actions → Refresh economic indicators → Run workflow**. It commits the snapshot only when data or source status changes. Use the manual `months` input for deeper backfill (up to 36 months; CPI components start in January 2026, so asking for earlier months marks them as failed). The default refresh revisits four completed months of components to capture revisions. The initial history is intentionally limited to the newest comparable base years and a targeted component backfill.
 
 | Indicator | Publisher | Method |
 |---|---|---|
@@ -38,6 +38,8 @@ No paid data credentials are needed for these public downloads. Check publisher 
 3. To redeploy automatically on bot-generated data commits in a private repository, create a **main** branch Deploy Hook in the Vercel project Git settings and save its URL as the GitHub Actions repository secret `VERCEL_DEPLOY_HOOK`. Do not put the URL in source code. The workflow calls the hook only when a data commit is pushed. Vercel may otherwise reject bot-authored commits.
 4. Trigger the refresh workflow to test the complete pipeline.
 
-## Dashboard
+## Pages
 
-Business profiles, sector watchlists, directional signals, source freshness, historical charts, adjustable cost-impact simulator, CSV imports/exports and browser-local preferences. CSV schema is `month,indicator,value` (YYYY-MM). The project is an early-warning dashboard, not a forecasting model or investment tool.
+**`index.html` — price tracker (home page).** Simple charts for small-business owners, in English and Hindi, built around the paper's advice to start with three indicators: wholesale prices, fuel and retail prices. `tracker-data.js` picks the figures out of `data/indicators.json`; `tracker.js` draws them. The headline, chart, markers, bars and next release dates all follow the data file, so nothing needs editing when new figures arrive. Only the snack-maker example is fixed: it is Table 6 of the paper.
+
+**`details.html` — detailed dashboard.** Business profiles, sector watchlists, directional signals, source freshness, historical charts, adjustable cost-impact simulator, CSV imports/exports and browser-local preferences. CSV schema is `month,indicator,value` (YYYY-MM). The project is an early-warning dashboard, not a forecasting model or investment tool.
