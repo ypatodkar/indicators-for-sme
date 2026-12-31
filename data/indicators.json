@@ -1,0 +1,2199 @@
+{
+  "observations": [
+    {
+      "indicator": "cpi",
+      "month": "2026-01",
+      "value": 2.74,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
+    },
+    {
+      "indicator": "cpi",
+      "month": "2026-02",
+      "value": 3.21,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
+    },
+    {
+      "indicator": "cpi",
+      "month": "2026-03",
+      "value": 3.4,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
+    },
+    {
+      "indicator": "cpi",
+      "month": "2026-04",
+      "value": 3.48,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
+    },
+    {
+      "indicator": "cpi",
+      "month": "2026-05",
+      "value": 3.93,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
+    },
+    {
+      "indicator": "cpi",
+      "month": "2026-06",
+      "value": 4.38,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
+    },
+    {
+      "indicator": "cpi",
+      "month": "2026-07",
+      "value": 4.45,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
+    },
+    {
+      "indicator": "cpi",
+      "month": "2026-08",
+      "value": 4.83,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
+    },
+    {
+      "indicator": "cpi",
+      "month": "2026-09",
+      "value": 5.54,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
+    },
+    {
+      "indicator": "cpi",
+      "month": "2026-10",
+      "value": 6.09,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
+    },
+    {
+      "indicator": "cpi",
+      "month": "2026-11",
+      "value": 6.17,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
+    },
+    {
+      "indicator": "crude",
+      "month": "2021-01",
+      "value": 55.25,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2021-01-29"
+    },
+    {
+      "indicator": "crude",
+      "month": "2021-02",
+      "value": 65.86,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2021-02-26"
+    },
+    {
+      "indicator": "crude",
+      "month": "2021-03",
+      "value": 63.52,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2021-03-31"
+    },
+    {
+      "indicator": "crude",
+      "month": "2021-04",
+      "value": 67.73,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2021-04-30"
+    },
+    {
+      "indicator": "crude",
+      "month": "2021-05",
+      "value": 69.36,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2021-05-28"
+    },
+    {
+      "indicator": "crude",
+      "month": "2021-06",
+      "value": 76.94,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2021-06-30"
+    },
+    {
+      "indicator": "crude",
+      "month": "2021-07",
+      "value": 77.72,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2021-07-30"
+    },
+    {
+      "indicator": "crude",
+      "month": "2021-08",
+      "value": 73.45,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2021-08-31"
+    },
+    {
+      "indicator": "crude",
+      "month": "2021-09",
+      "value": 77.81,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2021-09-30"
+    },
+    {
+      "indicator": "crude",
+      "month": "2021-10",
+      "value": 83.1,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2021-10-29"
+    },
+    {
+      "indicator": "crude",
+      "month": "2021-11",
+      "value": 70.86,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2021-11-30"
+    },
+    {
+      "indicator": "crude",
+      "month": "2021-12",
+      "value": 77.24,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2021-12-31"
+    },
+    {
+      "indicator": "crude",
+      "month": "2022-01",
+      "value": 92.35,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2022-01-31"
+    },
+    {
+      "indicator": "crude",
+      "month": "2022-02",
+      "value": 103.08,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2022-02-28"
+    },
+    {
+      "indicator": "crude",
+      "month": "2022-03",
+      "value": 107.29,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2022-03-31"
+    },
+    {
+      "indicator": "crude",
+      "month": "2022-04",
+      "value": 108.36,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2022-04-29"
+    },
+    {
+      "indicator": "crude",
+      "month": "2022-05",
+      "value": 125.53,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2022-05-31"
+    },
+    {
+      "indicator": "crude",
+      "month": "2022-06",
+      "value": 119.78,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2022-06-30"
+    },
+    {
+      "indicator": "crude",
+      "month": "2022-07",
+      "value": 111.51,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2022-07-29"
+    },
+    {
+      "indicator": "crude",
+      "month": "2022-08",
+      "value": 96.55,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2022-08-31"
+    },
+    {
+      "indicator": "crude",
+      "month": "2022-09",
+      "value": 88.9,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2022-09-30"
+    },
+    {
+      "indicator": "crude",
+      "month": "2022-10",
+      "value": 93.3,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2022-10-31"
+    },
+    {
+      "indicator": "crude",
+      "month": "2022-11",
+      "value": 85.61,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2022-11-30"
+    },
+    {
+      "indicator": "crude",
+      "month": "2022-12",
+      "value": 82.82,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2022-12-30"
+    },
+    {
+      "indicator": "crude",
+      "month": "2023-01",
+      "value": 83.42,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2023-01-31"
+    },
+    {
+      "indicator": "crude",
+      "month": "2023-02",
+      "value": 83.21,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2023-02-28"
+    },
+    {
+      "indicator": "crude",
+      "month": "2023-03",
+      "value": 79.19,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2023-03-31"
+    },
+    {
+      "indicator": "crude",
+      "month": "2023-04",
+      "value": 81.32,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2023-04-28"
+    },
+    {
+      "indicator": "crude",
+      "month": "2023-05",
+      "value": 71.98,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2023-05-31"
+    },
+    {
+      "indicator": "crude",
+      "month": "2023-06",
+      "value": 74.51,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2023-06-30"
+    },
+    {
+      "indicator": "crude",
+      "month": "2023-07",
+      "value": 85.22,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2023-07-31"
+    },
+    {
+      "indicator": "crude",
+      "month": "2023-08",
+      "value": 87.29,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2023-08-31"
+    },
+    {
+      "indicator": "crude",
+      "month": "2023-09",
+      "value": 95.86,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2023-09-29"
+    },
+    {
+      "indicator": "crude",
+      "month": "2023-10",
+      "value": 86.82,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2023-10-31"
+    },
+    {
+      "indicator": "crude",
+      "month": "2023-11",
+      "value": 81.72,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2023-11-30"
+    },
+    {
+      "indicator": "crude",
+      "month": "2023-12",
+      "value": 77.69,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2023-12-29"
+    },
+    {
+      "indicator": "crude",
+      "month": "2024-01",
+      "value": 82.98,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2024-01-31"
+    },
+    {
+      "indicator": "crude",
+      "month": "2024-02",
+      "value": 84.57,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2024-02-29"
+    },
+    {
+      "indicator": "crude",
+      "month": "2024-03",
+      "value": 86.17,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2024-03-28"
+    },
+    {
+      "indicator": "crude",
+      "month": "2024-04",
+      "value": 88.23,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2024-04-30"
+    },
+    {
+      "indicator": "crude",
+      "month": "2024-05",
+      "value": 79.41,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2024-05-31"
+    },
+    {
+      "indicator": "crude",
+      "month": "2024-06",
+      "value": 87.26,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2024-06-28"
+    },
+    {
+      "indicator": "crude",
+      "month": "2024-07",
+      "value": 81.39,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2024-07-31"
+    },
+    {
+      "indicator": "crude",
+      "month": "2024-08",
+      "value": 80.2,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2024-08-30"
+    },
+    {
+      "indicator": "crude",
+      "month": "2024-09",
+      "value": 72.35,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2024-09-30"
+    },
+    {
+      "indicator": "crude",
+      "month": "2024-10",
+      "value": 73.25,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2024-10-31"
+    },
+    {
+      "indicator": "crude",
+      "month": "2024-11",
+      "value": 74.16,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2024-11-29"
+    },
+    {
+      "indicator": "crude",
+      "month": "2024-12",
+      "value": 74.58,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2024-12-31"
+    },
+    {
+      "indicator": "crude",
+      "month": "2025-01",
+      "value": 77.11,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2025-01-31"
+    },
+    {
+      "indicator": "crude",
+      "month": "2025-02",
+      "value": 74.76,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2025-02-28"
+    },
+    {
+      "indicator": "crude",
+      "month": "2025-03",
+      "value": 77.23,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2025-03-31"
+    },
+    {
+      "indicator": "crude",
+      "month": "2025-04",
+      "value": 63.37,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2025-04-30"
+    },
+    {
+      "indicator": "crude",
+      "month": "2025-05",
+      "value": 64.32,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2025-05-30"
+    },
+    {
+      "indicator": "crude",
+      "month": "2025-06",
+      "value": 68.15,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2025-06-30"
+    },
+    {
+      "indicator": "crude",
+      "month": "2025-07",
+      "value": 73.43,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2025-07-31"
+    },
+    {
+      "indicator": "crude",
+      "month": "2025-08",
+      "value": 67.83,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2025-08-29"
+    },
+    {
+      "indicator": "crude",
+      "month": "2025-09",
+      "value": 68.52,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2025-09-30"
+    },
+    {
+      "indicator": "crude",
+      "month": "2025-10",
+      "value": 65.44,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2025-10-31"
+    },
+    {
+      "indicator": "crude",
+      "month": "2025-11",
+      "value": 64.07,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2025-11-28"
+    },
+    {
+      "indicator": "crude",
+      "month": "2025-12",
+      "value": 61.35,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2025-12-31"
+    },
+    {
+      "indicator": "crude",
+      "month": "2026-01",
+      "value": 72.25,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2026-01-30"
+    },
+    {
+      "indicator": "crude",
+      "month": "2026-02",
+      "value": 71.32,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2026-02-27"
+    },
+    {
+      "indicator": "crude",
+      "month": "2026-03",
+      "value": 126.69,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2026-03-31"
+    },
+    {
+      "indicator": "crude",
+      "month": "2026-04",
+      "value": 124.24,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2026-04-30"
+    },
+    {
+      "indicator": "crude",
+      "month": "2026-05",
+      "value": 92.88,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2026-05-29"
+    },
+    {
+      "indicator": "crude",
+      "month": "2026-06",
+      "value": 70.46,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2026-06-30"
+    },
+    {
+      "indicator": "crude",
+      "month": "2026-07",
+      "value": 96.95,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2026-07-31"
+    },
+    {
+      "indicator": "crude",
+      "month": "2026-08",
+      "value": 89.75,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2026-08-28"
+    },
+    {
+      "indicator": "crude",
+      "month": "2026-09",
+      "value": 115.91,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2026-09-30"
+    },
+    {
+      "indicator": "crude",
+      "month": "2026-10",
+      "value": 120.15,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2026-10-30"
+    },
+    {
+      "indicator": "crude",
+      "month": "2026-11",
+      "value": 99.13,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2026-11-30"
+    },
+    {
+      "indicator": "crude",
+      "month": "2026-12",
+      "value": 88.09,
+      "source": "US EIA Brent via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "observation_date": "2026-12-29"
+    },
+    {
+      "indicator": "energy",
+      "month": "2026-08",
+      "value": 23.1555,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "energy",
+      "month": "2026-09",
+      "value": 26.8793,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "energy",
+      "month": "2026-10",
+      "value": 32.8358,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "energy",
+      "month": "2026-11",
+      "value": 31.2217,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "food",
+      "month": "2026-08",
+      "value": 5.97,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
+    },
+    {
+      "indicator": "food",
+      "month": "2026-09",
+      "value": 7.74,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
+    },
+    {
+      "indicator": "food",
+      "month": "2026-10",
+      "value": 8.94,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
+    },
+    {
+      "indicator": "food",
+      "month": "2026-11",
+      "value": 9.04,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
+    },
+    {
+      "indicator": "fx",
+      "month": "2021-01",
+      "value": 72.84,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2021-01-29"
+    },
+    {
+      "indicator": "fx",
+      "month": "2021-02",
+      "value": 73.92,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2021-02-26"
+    },
+    {
+      "indicator": "fx",
+      "month": "2021-03",
+      "value": 73.14,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2021-03-31"
+    },
+    {
+      "indicator": "fx",
+      "month": "2021-04",
+      "value": 74.0,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2021-04-30"
+    },
+    {
+      "indicator": "fx",
+      "month": "2021-05",
+      "value": 72.42,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2021-05-28"
+    },
+    {
+      "indicator": "fx",
+      "month": "2021-06",
+      "value": 74.33,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2021-06-30"
+    },
+    {
+      "indicator": "fx",
+      "month": "2021-07",
+      "value": 74.34,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2021-07-30"
+    },
+    {
+      "indicator": "fx",
+      "month": "2021-08",
+      "value": 72.95,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2021-08-31"
+    },
+    {
+      "indicator": "fx",
+      "month": "2021-09",
+      "value": 74.16,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2021-09-30"
+    },
+    {
+      "indicator": "fx",
+      "month": "2021-10",
+      "value": 75.0,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2021-10-29"
+    },
+    {
+      "indicator": "fx",
+      "month": "2021-11",
+      "value": 75.1,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2021-11-30"
+    },
+    {
+      "indicator": "fx",
+      "month": "2021-12",
+      "value": 74.39,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2021-12-30"
+    },
+    {
+      "indicator": "fx",
+      "month": "2022-01",
+      "value": 74.6,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2022-01-31"
+    },
+    {
+      "indicator": "fx",
+      "month": "2022-02",
+      "value": 75.49,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2022-02-28"
+    },
+    {
+      "indicator": "fx",
+      "month": "2022-03",
+      "value": 75.87,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2022-03-31"
+    },
+    {
+      "indicator": "fx",
+      "month": "2022-04",
+      "value": 76.48,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2022-04-29"
+    },
+    {
+      "indicator": "fx",
+      "month": "2022-05",
+      "value": 77.59,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2022-05-31"
+    },
+    {
+      "indicator": "fx",
+      "month": "2022-06",
+      "value": 79.02,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2022-06-30"
+    },
+    {
+      "indicator": "fx",
+      "month": "2022-07",
+      "value": 79.33,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2022-07-29"
+    },
+    {
+      "indicator": "fx",
+      "month": "2022-08",
+      "value": 79.45,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2022-08-31"
+    },
+    {
+      "indicator": "fx",
+      "month": "2022-09",
+      "value": 81.37,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2022-09-30"
+    },
+    {
+      "indicator": "fx",
+      "month": "2022-10",
+      "value": 82.73,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2022-10-31"
+    },
+    {
+      "indicator": "fx",
+      "month": "2022-11",
+      "value": 81.43,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2022-11-30"
+    },
+    {
+      "indicator": "fx",
+      "month": "2022-12",
+      "value": 82.72,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2022-12-30"
+    },
+    {
+      "indicator": "fx",
+      "month": "2023-01",
+      "value": 81.69,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2023-01-31"
+    },
+    {
+      "indicator": "fx",
+      "month": "2023-02",
+      "value": 82.57,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2023-02-28"
+    },
+    {
+      "indicator": "fx",
+      "month": "2023-03",
+      "value": 82.19,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2023-03-31"
+    },
+    {
+      "indicator": "fx",
+      "month": "2023-04",
+      "value": 81.84,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2023-04-28"
+    },
+    {
+      "indicator": "fx",
+      "month": "2023-05",
+      "value": 82.68,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2023-05-31"
+    },
+    {
+      "indicator": "fx",
+      "month": "2023-06",
+      "value": 82.06,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2023-06-30"
+    },
+    {
+      "indicator": "fx",
+      "month": "2023-07",
+      "value": 82.24,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2023-07-31"
+    },
+    {
+      "indicator": "fx",
+      "month": "2023-08",
+      "value": 82.78,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2023-08-31"
+    },
+    {
+      "indicator": "fx",
+      "month": "2023-09",
+      "value": 83.08,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2023-09-29"
+    },
+    {
+      "indicator": "fx",
+      "month": "2023-10",
+      "value": 83.26,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2023-10-31"
+    },
+    {
+      "indicator": "fx",
+      "month": "2023-11",
+      "value": 83.36,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2023-11-30"
+    },
+    {
+      "indicator": "fx",
+      "month": "2023-12",
+      "value": 83.19,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2023-12-29"
+    },
+    {
+      "indicator": "fx",
+      "month": "2024-01",
+      "value": 83.02,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2024-01-31"
+    },
+    {
+      "indicator": "fx",
+      "month": "2024-02",
+      "value": 82.87,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2024-02-29"
+    },
+    {
+      "indicator": "fx",
+      "month": "2024-03",
+      "value": 83.34,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2024-03-29"
+    },
+    {
+      "indicator": "fx",
+      "month": "2024-04",
+      "value": 83.44,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2024-04-30"
+    },
+    {
+      "indicator": "fx",
+      "month": "2024-05",
+      "value": 83.43,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2024-05-31"
+    },
+    {
+      "indicator": "fx",
+      "month": "2024-06",
+      "value": 83.33,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2024-06-28"
+    },
+    {
+      "indicator": "fx",
+      "month": "2024-07",
+      "value": 83.73,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2024-07-31"
+    },
+    {
+      "indicator": "fx",
+      "month": "2024-08",
+      "value": 83.83,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2024-08-30"
+    },
+    {
+      "indicator": "fx",
+      "month": "2024-09",
+      "value": 83.76,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2024-09-30"
+    },
+    {
+      "indicator": "fx",
+      "month": "2024-10",
+      "value": 84.06,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2024-10-31"
+    },
+    {
+      "indicator": "fx",
+      "month": "2024-11",
+      "value": 84.48,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2024-11-29"
+    },
+    {
+      "indicator": "fx",
+      "month": "2024-12",
+      "value": 85.55,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2024-12-31"
+    },
+    {
+      "indicator": "fx",
+      "month": "2025-01",
+      "value": 86.54,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2025-01-31"
+    },
+    {
+      "indicator": "fx",
+      "month": "2025-02",
+      "value": 87.5,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2025-02-28"
+    },
+    {
+      "indicator": "fx",
+      "month": "2025-03",
+      "value": 85.43,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2025-03-31"
+    },
+    {
+      "indicator": "fx",
+      "month": "2025-04",
+      "value": 84.49,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2025-04-30"
+    },
+    {
+      "indicator": "fx",
+      "month": "2025-05",
+      "value": 85.5,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2025-05-30"
+    },
+    {
+      "indicator": "fx",
+      "month": "2025-06",
+      "value": 85.74,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2025-06-30"
+    },
+    {
+      "indicator": "fx",
+      "month": "2025-07",
+      "value": 87.6,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2025-07-31"
+    },
+    {
+      "indicator": "fx",
+      "month": "2025-08",
+      "value": 88.18,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2025-08-29"
+    },
+    {
+      "indicator": "fx",
+      "month": "2025-09",
+      "value": 88.78,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2025-09-30"
+    },
+    {
+      "indicator": "fx",
+      "month": "2025-10",
+      "value": 88.75,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2025-10-31"
+    },
+    {
+      "indicator": "fx",
+      "month": "2025-11",
+      "value": 89.43,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2025-11-28"
+    },
+    {
+      "indicator": "fx",
+      "month": "2025-12",
+      "value": 89.84,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2025-12-31"
+    },
+    {
+      "indicator": "fx",
+      "month": "2026-01",
+      "value": 91.98,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2026-01-30"
+    },
+    {
+      "indicator": "fx",
+      "month": "2026-02",
+      "value": 91.03,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2026-02-27"
+    },
+    {
+      "indicator": "fx",
+      "month": "2026-03",
+      "value": 93.83,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2026-03-31"
+    },
+    {
+      "indicator": "fx",
+      "month": "2026-04",
+      "value": 94.91,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2026-04-30"
+    },
+    {
+      "indicator": "fx",
+      "month": "2026-05",
+      "value": 95.0,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2026-05-29"
+    },
+    {
+      "indicator": "fx",
+      "month": "2026-06",
+      "value": 94.66,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2026-06-30"
+    },
+    {
+      "indicator": "fx",
+      "month": "2026-07",
+      "value": 95.38,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2026-07-31"
+    },
+    {
+      "indicator": "fx",
+      "month": "2026-08",
+      "value": 95.16,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2026-08-31"
+    },
+    {
+      "indicator": "fx",
+      "month": "2026-09",
+      "value": 95.83,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2026-09-30"
+    },
+    {
+      "indicator": "fx",
+      "month": "2026-10",
+      "value": 94.94,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2026-10-30"
+    },
+    {
+      "indicator": "fx",
+      "month": "2026-11",
+      "value": 92.3,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2026-11-30"
+    },
+    {
+      "indicator": "fx",
+      "month": "2026-12",
+      "value": 92.84,
+      "source": "Federal Reserve H.10 via FRED",
+      "source_url": "https://fred.stlouisfed.org/series/DEXINUS",
+      "observation_date": "2026-12-24"
+    },
+    {
+      "indicator": "manufactured",
+      "month": "2026-08",
+      "value": 8.4661,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "manufactured",
+      "month": "2026-09",
+      "value": 9.5618,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "manufactured",
+      "month": "2026-10",
+      "value": 9.5427,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "manufactured",
+      "month": "2026-11",
+      "value": 9.0457,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "primary",
+      "month": "2026-08",
+      "value": 7.1168,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "primary",
+      "month": "2026-09",
+      "value": 8.4011,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "primary",
+      "month": "2026-10",
+      "value": 9.2391,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "primary",
+      "month": "2026-11",
+      "value": 9.35,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "repo",
+      "month": "2021-01",
+      "value": 4.0,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2021-01-30"
+    },
+    {
+      "indicator": "repo",
+      "month": "2021-02",
+      "value": 4.0,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2021-02-26"
+    },
+    {
+      "indicator": "repo",
+      "month": "2021-03",
+      "value": 4.0,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2021-03-31"
+    },
+    {
+      "indicator": "repo",
+      "month": "2021-04",
+      "value": 4.0,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2021-04-30"
+    },
+    {
+      "indicator": "repo",
+      "month": "2021-05",
+      "value": 4.0,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2021-05-31"
+    },
+    {
+      "indicator": "repo",
+      "month": "2021-06",
+      "value": 4.0,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2021-06-30"
+    },
+    {
+      "indicator": "repo",
+      "month": "2021-07",
+      "value": 4.0,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2021-07-31"
+    },
+    {
+      "indicator": "repo",
+      "month": "2021-08",
+      "value": 4.0,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2021-08-31"
+    },
+    {
+      "indicator": "repo",
+      "month": "2021-09",
+      "value": 4.0,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2021-09-29"
+    },
+    {
+      "indicator": "repo",
+      "month": "2021-10",
+      "value": 4.0,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2021-10-30"
+    },
+    {
+      "indicator": "repo",
+      "month": "2021-11",
+      "value": 4.0,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2021-11-30"
+    },
+    {
+      "indicator": "repo",
+      "month": "2021-12",
+      "value": 4.0,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2021-12-31"
+    },
+    {
+      "indicator": "repo",
+      "month": "2022-01",
+      "value": 4.0,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2022-01-31"
+    },
+    {
+      "indicator": "repo",
+      "month": "2022-02",
+      "value": 4.0,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2022-02-28"
+    },
+    {
+      "indicator": "repo",
+      "month": "2022-03",
+      "value": 4.0,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2022-03-31"
+    },
+    {
+      "indicator": "repo",
+      "month": "2022-04",
+      "value": 4.0,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2022-04-30"
+    },
+    {
+      "indicator": "repo",
+      "month": "2022-05",
+      "value": 4.4,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2022-05-31"
+    },
+    {
+      "indicator": "repo",
+      "month": "2022-06",
+      "value": 4.9,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2022-06-30"
+    },
+    {
+      "indicator": "repo",
+      "month": "2022-07",
+      "value": 4.9,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2022-07-30"
+    },
+    {
+      "indicator": "repo",
+      "month": "2022-08",
+      "value": 5.4,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2022-08-30"
+    },
+    {
+      "indicator": "repo",
+      "month": "2022-09",
+      "value": 5.9,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2022-09-30"
+    },
+    {
+      "indicator": "repo",
+      "month": "2022-10",
+      "value": 5.9,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2022-10-31"
+    },
+    {
+      "indicator": "repo",
+      "month": "2022-11",
+      "value": 5.9,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2022-11-30"
+    },
+    {
+      "indicator": "repo",
+      "month": "2022-12",
+      "value": 6.25,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2022-12-31"
+    },
+    {
+      "indicator": "repo",
+      "month": "2023-01",
+      "value": 6.25,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2023-01-31"
+    },
+    {
+      "indicator": "repo",
+      "month": "2023-02",
+      "value": 6.5,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2023-02-28"
+    },
+    {
+      "indicator": "repo",
+      "month": "2023-03",
+      "value": 6.5,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2023-03-31"
+    },
+    {
+      "indicator": "repo",
+      "month": "2023-04",
+      "value": 6.5,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2023-04-29"
+    },
+    {
+      "indicator": "repo",
+      "month": "2023-05",
+      "value": 6.5,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2023-05-31"
+    },
+    {
+      "indicator": "repo",
+      "month": "2023-06",
+      "value": 6.5,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2023-06-30"
+    },
+    {
+      "indicator": "repo",
+      "month": "2023-07",
+      "value": 6.5,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2023-07-31"
+    },
+    {
+      "indicator": "repo",
+      "month": "2023-08",
+      "value": 6.5,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2023-08-31"
+    },
+    {
+      "indicator": "repo",
+      "month": "2023-09",
+      "value": 6.5,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2023-09-30"
+    },
+    {
+      "indicator": "repo",
+      "month": "2023-10",
+      "value": 6.5,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2023-10-31"
+    },
+    {
+      "indicator": "repo",
+      "month": "2023-11",
+      "value": 6.5,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2023-11-30"
+    },
+    {
+      "indicator": "repo",
+      "month": "2023-12",
+      "value": 6.5,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2023-12-30"
+    },
+    {
+      "indicator": "repo",
+      "month": "2024-01",
+      "value": 6.5,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2024-01-31"
+    },
+    {
+      "indicator": "repo",
+      "month": "2024-02",
+      "value": 6.5,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2024-02-29"
+    },
+    {
+      "indicator": "repo",
+      "month": "2024-03",
+      "value": 6.5,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2024-03-30"
+    },
+    {
+      "indicator": "repo",
+      "month": "2024-04",
+      "value": 6.5,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2024-04-30"
+    },
+    {
+      "indicator": "repo",
+      "month": "2024-05",
+      "value": 6.5,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2024-05-31"
+    },
+    {
+      "indicator": "repo",
+      "month": "2024-06",
+      "value": 6.5,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2024-06-29"
+    },
+    {
+      "indicator": "repo",
+      "month": "2024-07",
+      "value": 6.5,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2024-07-31"
+    },
+    {
+      "indicator": "repo",
+      "month": "2024-08",
+      "value": 6.5,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2024-08-31"
+    },
+    {
+      "indicator": "repo",
+      "month": "2024-09",
+      "value": 6.5,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2024-09-30"
+    },
+    {
+      "indicator": "repo",
+      "month": "2024-10",
+      "value": 6.5,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2024-10-31"
+    },
+    {
+      "indicator": "repo",
+      "month": "2024-11",
+      "value": 6.5,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2024-11-30"
+    },
+    {
+      "indicator": "repo",
+      "month": "2024-12",
+      "value": 6.5,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2024-12-31"
+    },
+    {
+      "indicator": "repo",
+      "month": "2025-01",
+      "value": 6.5,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2025-01-31"
+    },
+    {
+      "indicator": "repo",
+      "month": "2025-02",
+      "value": 6.25,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2025-02-28"
+    },
+    {
+      "indicator": "repo",
+      "month": "2025-03",
+      "value": 6.25,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2025-03-29"
+    },
+    {
+      "indicator": "repo",
+      "month": "2025-04",
+      "value": 6.0,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2025-04-30"
+    },
+    {
+      "indicator": "repo",
+      "month": "2025-05",
+      "value": 6.0,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2025-05-31"
+    },
+    {
+      "indicator": "repo",
+      "month": "2025-06",
+      "value": 5.5,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2025-06-30"
+    },
+    {
+      "indicator": "repo",
+      "month": "2025-07",
+      "value": 5.5,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2025-07-31"
+    },
+    {
+      "indicator": "repo",
+      "month": "2025-08",
+      "value": 5.5,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2025-08-29"
+    },
+    {
+      "indicator": "repo",
+      "month": "2025-09",
+      "value": 5.5,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2025-09-30"
+    },
+    {
+      "indicator": "repo",
+      "month": "2025-10",
+      "value": 5.5,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2025-10-31"
+    },
+    {
+      "indicator": "repo",
+      "month": "2025-11",
+      "value": 5.5,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2025-11-29"
+    },
+    {
+      "indicator": "repo",
+      "month": "2025-12",
+      "value": 5.25,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2025-12-31"
+    },
+    {
+      "indicator": "repo",
+      "month": "2026-01",
+      "value": 5.25,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2026-01-30"
+    },
+    {
+      "indicator": "repo",
+      "month": "2026-02",
+      "value": 5.25,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2026-02-27"
+    },
+    {
+      "indicator": "repo",
+      "month": "2026-03",
+      "value": 5.25,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2026-03-30"
+    },
+    {
+      "indicator": "repo",
+      "month": "2026-04",
+      "value": 5.25,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2026-04-30"
+    },
+    {
+      "indicator": "repo",
+      "month": "2026-05",
+      "value": 5.25,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2026-05-29"
+    },
+    {
+      "indicator": "repo",
+      "month": "2026-06",
+      "value": 5.25,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2026-06-30"
+    },
+    {
+      "indicator": "repo",
+      "month": "2026-07",
+      "value": 5.25,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2026-07-31"
+    },
+    {
+      "indicator": "repo",
+      "month": "2026-08",
+      "value": 5.25,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2026-08-31"
+    },
+    {
+      "indicator": "repo",
+      "month": "2026-09",
+      "value": 5.25,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2026-09-30"
+    },
+    {
+      "indicator": "repo",
+      "month": "2026-10",
+      "value": 5.5,
+      "source": "BIS / RBI policy rate",
+      "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN",
+      "observation_date": "2026-10-19"
+    },
+    {
+      "indicator": "transport",
+      "month": "2026-08",
+      "value": 4.61,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
+    },
+    {
+      "indicator": "transport",
+      "month": "2026-09",
+      "value": 5.01,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
+    },
+    {
+      "indicator": "transport",
+      "month": "2026-10",
+      "value": 5.84,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
+    },
+    {
+      "indicator": "transport",
+      "month": "2026-11",
+      "value": 5.98,
+      "source": "MoSPI CPI (2024 base)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=cpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2024-04",
+      "value": 0.9091,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2024-05",
+      "value": 1.8256,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2024-06",
+      "value": 2.4415,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2024-07",
+      "value": 1.9173,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2024-08",
+      "value": 1.3065,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2024-09",
+      "value": 1.6064,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2024-10",
+      "value": 1.998,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2024-11",
+      "value": 1.998,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2024-12",
+      "value": 2.2133,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2025-01",
+      "value": 1.8127,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2025-02",
+      "value": 1.6113,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2025-03",
+      "value": 1.2072,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2025-04",
+      "value": 0.6006,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2025-05",
+      "value": -0.1992,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2025-06",
+      "value": -0.3972,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2025-07",
+      "value": -0.7921,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2025-08",
+      "value": 0.0,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2025-09",
+      "value": -0.1976,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2025-10",
+      "value": -1.1753,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2025-11",
+      "value": -0.5877,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2025-12",
+      "value": 0.2953,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2026-01",
+      "value": 1.1869,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2026-02",
+      "value": 2.1804,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2026-03",
+      "value": 3.9761,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2026-04",
+      "value": 8.3582,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2026-05",
+      "value": 9.8802,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2026-06",
+      "value": 9.9701,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2026-07",
+      "value": 9.7804,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2026-08",
+      "value": 9.9206,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2026-09",
+      "value": 11.3861,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2026-10",
+      "value": 12.2894,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    },
+    {
+      "indicator": "wpi",
+      "month": "2026-11",
+      "value": 11.9212,
+      "source": "MoSPI WPI (2022-23 base; calculated YoY)",
+      "source_url": "https://esankhyiki.mospi.gov.in/macroindicators?product=wpi&tab=api"
+    }
+  ],
+  "status": {
+    "cpi": {
+      "state": "ok",
+      "latest_month": "2026-11"
+    },
+    "food": {
+      "state": "ok",
+      "latest_month": "2026-11"
+    },
+    "transport": {
+      "state": "ok",
+      "latest_month": "2026-11"
+    },
+    "wpi": {
+      "state": "ok",
+      "latest_month": "2026-11"
+    },
+    "primary": {
+      "state": "ok",
+      "latest_month": "2026-11"
+    },
+    "energy": {
+      "state": "ok",
+      "latest_month": "2026-11"
+    },
+    "manufactured": {
+      "state": "ok",
+      "latest_month": "2026-11"
+    },
+    "fx": {
+      "state": "ok",
+      "latest_month": "2026-12"
+    },
+    "crude": {
+      "state": "ok",
+      "latest_month": "2026-12"
+    },
+    "repo": {
+      "state": "ok",
+      "latest_month": "2026-10"
+    }
+  }
+}

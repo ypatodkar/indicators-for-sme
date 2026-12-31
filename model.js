@@ -10,9 +10,9 @@ const indicators={
  primary:{name:'Primary articles',short:'Primary articles',unit:'%',type:'WPI component · YoY',source:'Office of Economic Adviser',url:'https://eaindustry.nic.in/',why:'Raw agricultural and mineral input price pressure.'},
  manufactured:{name:'Manufactured inputs',short:'Manufactured goods',unit:'%',type:'WPI component · YoY',source:'Office of Economic Adviser',url:'https://eaindustry.nic.in/',why:'Signals changes in manufactured goods and packaging prices.'},
  transport:{name:'Transport inflation',short:'Transport',unit:'%',type:'CPI component · YoY',source:'MoSPI',url:'https://www.mospi.gov.in/',why:'A broad signal of transport costs; not a freight quote.'},
- repo:{name:'RBI repo rate',short:'Repo rate',unit:'%',type:'Policy rate',source:'Reserve Bank of India',url:'https://www.rbi.org.in/',why:'Working capital and borrowing rates may respond to policy changes.'},
- fx:{name:'USD / INR',short:'USD/INR',unit:'₹',type:'INR per USD',source:'Financial Benchmarks India',url:'https://www.fbil.org.in/',why:'An increase makes dollar-priced imports and software costlier.'},
- crude:{name:'Crude oil',short:'Crude oil',unit:'$',type:'USD per barrel · user-defined consistent benchmark',source:'Petroleum Planning & Analysis Cell',url:'https://ppac.gov.in/',why:'Affects fuel-intensive operations and transportation.'}
+ repo:{name:'RBI repo rate',short:'Repo rate',unit:'%',type:'Policy rate · last available daily quote',source:'BIS / Reserve Bank of India',url:'https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.IN',why:'Working capital and borrowing rates may respond to policy changes.'},
+ fx:{name:'USD / INR',short:'USD/INR',unit:'₹',type:'INR per USD · last available daily quote',source:'Federal Reserve H.10 via FRED',url:'https://fred.stlouisfed.org/series/DEXINUS',why:'An increase makes dollar-priced imports and software costlier.'},
+ crude:{name:'Crude oil',short:'Crude oil',unit:'$',type:'USD per barrel · Brent, last available daily quote',source:'US EIA Brent via FRED',url:'https://fred.stlouisfed.org/series/DCOILBRENTEU',why:'Affects fuel-intensive operations and transportation.'}
 };
 const seed=Object.entries(series).flatMap(([id,values])=>values.flatMap((value,i)=>value===null?[]:[{month:months[i],indicator:id,value,source:'Research paper'}])).concat([{month:'2026-01',indicator:'cpi',value:2.75,source:'Research paper'},{month:'2026-02',indicator:'cpi',value:3.21,source:'Research paper'},{month:'2026-03',indicator:'cpi',value:3.40,source:'Research paper'}]);
 const sectors={
